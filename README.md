@@ -125,3 +125,5 @@ So, if you wish to go the "extra mile" and optimize your cPanel server both thro
 ---
 
 **Copyright &copy; 2014 - 2022 [Kodeka OÜ](https://kodeka.io)**
+
+<!-- last maintained: 2026-12-02 -->
